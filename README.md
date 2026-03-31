@@ -1,16 +1,20 @@
-## Hi there 👋
+👩‍🎓 About Me
 
-<!--
-**aarathi25mip10059-cloud/aarathi25mip10059-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Aarathi Ranjith, A first-year Integrated M.Tech at student at VIT Bhopal University. I am currently learning digital literacy and exploring different online tools and platforms that will help me in my academic and professional journey.
 
-Here are some ideas to get you started:
+🎓 Education
+Integrated M.tech in Computation and Data Science 
+VIT Bhopal University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 Interests
+Learning new technologies
+Improving digital skills
+Exploring coding platforms
+
+🚀 Goals
+I aim to build strong technical skills, create useful projects, and develop a professional digital presence over the next four years.
+
+📚 Currently Learning
+Digital Literacy
+GitHub basics
+Online collaboration tools
